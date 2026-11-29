@@ -1,0 +1,42 @@
+# Ignore everything at root by default (allowlist strategy).
+# Prevents accidentally committing credentials (auth.json), sessions,
+# caches, installed runtimes (install/, bin/, npm/), or extension state.
+/*
+
+# Repository metadata & documentation
+!/.gitignore
+!/.gitattributes
+!/README.md
+
+# Core Pi configuration
+!/settings.json
+!/keybindings.json
+!/models.json
+!/mcp.json
+
+# User instructions & system prompt customizations
+!/AGENTS.md
+!/AGENTS.MD
+!/AGENTS.override.md
+!/CLAUDE.md
+!/CLAUDE.MD
+!/SYSTEM.md
+!/APPEND_SYSTEM.md
+
+# User resources
+!/extensions/
+!/prompts/
+!/skills/
+!/themes/
+
+# Extension configurations (config only, never runtime state or caches)
+!/antigravity-bridge/
+/antigravity-bridge/*
+!/antigravity-bridge/config.json
+
+# OS / editor / runtime junk inside tracked directories
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+node_modules/
