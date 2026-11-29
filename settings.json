@@ -3,6 +3,7 @@
     "npm:pi-agent-browser-native",
     "npm:pi-web-access",
     "npm:pi-subagents",
-    "npm:@juicesharp/rpiv-ask-user-question"
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-sandbox-minimal"
   ]
 }
